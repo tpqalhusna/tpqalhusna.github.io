@@ -11,7 +11,7 @@
 const invitationData = {
   eventName: "Undangan Do'a & Istighosah (Peringatan Haul)",
   personName: "Ayahanda H. Damanhury, Ibunda Hj. Armapuri, & Adinda H. Mursal Azis",
-  hostName: "Dr. H. Sudirman D Hury",
+  hostName: "Dr. H. Sudirman D Hury, S.H., MM., M.Sc.",
   dateTime: "2026-09-20T08:30:00+07:00",
   displayDate: "Minggu, 20 September 2026",
   time: "08.30 WIB – Selesai",
